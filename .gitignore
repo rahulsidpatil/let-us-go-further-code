@@ -1,0 +1,8 @@
+.DS_Store
+*.out
+*.prof
+*.test
+chapter-05-infrastructure-as-code-and-containerized-go/infra/.terraform/
+chapter-05-infrastructure-as-code-and-containerized-go/infra/*.tfplan
+chapter-05-infrastructure-as-code-and-containerized-go/infra/terraform.tfstate
+chapter-05-infrastructure-as-code-and-containerized-go/infra/terraform.tfstate.*
